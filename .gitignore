@@ -1,0 +1,5 @@
+*.vvp
+*.vcd
+obj_dir/
+formal/async_fifo_prove/
+formal/async_fifo_cover/
