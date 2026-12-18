@@ -19,3 +19,4 @@ A synthesizable, clock-domain crossing (CDC) Asynchronous FIFO wrapped in an AMB
 - **Formal Verification (`sby -f formal/async_fifo.sby`)**: `PASS` (`prove` & `cover`) — mathematically proves `$onehot0` single-bit Gray pointer transitions and bounded occupancy `(wbin - rbin) <= DEPTH` across unconstrained asynchronous clocks.
 - **Static Linting (`Verilator 5.055 -Wall`)**: 0 errors, 0 warnings.
 - **AXI4-Lite Simulation (`Icarus Verilog`)**: Verified reset status, burst writes/reads, pointer synchronization latency, and `SLVERR` (`2'b10`) responses.
+"# axi4lite-async-fifo" 
